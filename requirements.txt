@@ -1,0 +1,18 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+
+
+
+
+
+
+# File Structure
+# .
+# ├── main.py
+# ├── mysql/
+# │   ├── model.py
+# │   ├── mysql.py
+# │   └── schema.py
+# └── requirements.txt
